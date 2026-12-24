@@ -63,8 +63,11 @@
     <string name="choose_app">Elegir aplicación para abrir</string>
     <string name="choose_action">Elegir acción</string>
     <string name="no_launchable_apps">No hay aplicaciones disponibles para abrir</string>
+    <string name="choose_shortcut">Elegir acceso directo</string>
+    <string name="no_shortcut_apps">Ninguna aplicación ofrece accesos directos</string>
     <string name="app_missing">Aplicación no disponible · elige otra vez</string>
     <string name="launch_app_named">Abrir aplicación · %1$s</string>
+    <string name="launch_shortcut_named">Acceso directo · %1$s</string>
     <string name="consent_title">Acceso de accesibilidad</string>
     <string name="consent_body">RightPress usa la API de accesibilidad para procesar el clic derecho del ratón y los atajos de un teclado externo. Funciona mientras el servicio esté activado, aunque cierres la pantalla de la aplicación.\n\nAcceso y acciones\n• Comprobar la jerarquía, la posición y las acciones compatibles de los elementos de la pantalla\n• Recibir eventos de teclado y compararlos con tus atajos\n• Convertir clics derechos, clics y rueda en pulsaciones largas, toques y desplazamientos\n• Ejecutar las acciones seleccionadas de Atrás, Inicio, notificaciones y apertura de aplicaciones\n\nAlmacenamiento y uso compartido\n• No guardar contenido de pantalla ni historial de entrada\n• Guardar solo la configuración y el consentimiento en este dispositivo\n• No transmitir ni compartir datos externamente\n\nPuedes desactivar el servicio en cualquier momento en los ajustes de accesibilidad de Android.</string>
     <string name="consent_accept">Aceptar y continuar</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">Abrir notificaciones</string>
     <string name="action_quick_settings">Abrir ajustes rápidos</string>
     <string name="action_launch_app">Abrir aplicación</string>
+    <string name="action_launch_shortcut">Abrir acceso directo de aplicación</string>
     <string name="action_toggle_mouse">Activar/desactivar reasignación del ratón</string>
     <string name="description_unknown">Acción no compatible</string>
     <string name="description_long_press">Pulsación larga donde está el puntero · toque al soltar si no se admite</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">Abrir el panel de notificaciones</string>
     <string name="description_quick_settings">Abrir ajustes rápidos</string>
     <string name="description_launch_app">Abrir la aplicación seleccionada</string>
+    <string name="description_launch_shortcut">Ejecutar un acceso directo de otra aplicación</string>
     <string name="description_toggle_mouse">Activar/desactivar solo el modo ratón · conservar ajustes del teclado</string>
     <string name="error_duplicate_chord">Combinación ya asignada · incluye atajos desactivados</string>
     <string name="error_mouse_action">Acción del clic derecho no compatible</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">No se pudo guardar el atajo</string>
     <string name="consent_required">Acepta primero el aviso de accesibilidad en RightPress</string>
     <string name="error_launch_app">No se pudo abrir la aplicación · selecciónala de nuevo</string>
+    <string name="error_shortcut_unsupported">La aplicación no devolvió un acceso directo utilizable</string>
+    <string name="error_launch_shortcut">No se pudo abrir el acceso directo · selecciónalo de nuevo</string>
     <string name="error_action_unavailable">Acción no disponible en esta pantalla</string>
     <string name="overlay_title">Reasignación del ratón RightPress</string>
     <string name="stop_mouse">Desactivar ratón</string>

@@ -1216,6 +1216,58 @@ public final class RightPressInstrumentationTest extends InstrumentationTestCase
             waitForForegroundPackage(context.getPackageName(), 5000));
     }
 
+    public void testAppShortcutPersistsExtrasAndRejectsUnusableResults() {
+        Intent launch = new Intent("qa.RUN").setClassName("qa.app", "qa.app.Run")
+            .putExtra("macro", "A;B=ü").putExtra("id", 42L).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        AppShortcut chosen = AppShortcut.fromResult(shortcutResult(launch, " Macro "), "Fallback");
+        assertNotNull(chosen);
+        assertEquals("Macro", chosen.name);
+        shortcutStore().upsert(new ShortcutRule("qa_shortcut", KeyEvent.KEYCODE_K, CTRL_ALT,
+            ActionCatalog.LAUNCH_SHORTCUT, null, true, chosen.uri, chosen.name));
+        shortcutStore().upsert(ruleById(shortcutStore(), "qa_shortcut").withEnabled(false));
+        ShortcutRule saved = ruleById(shortcutStore(), "qa_shortcut");
+        assertFalse(saved.enabled);
+        assertEquals("Macro", saved.shortcutName);
+        Intent restored = AppShortcut.parse(saved.shortcutUri);
+        assertEquals(launch.getComponent(), restored.getComponent());
+        assertEquals("qa.RUN", restored.getAction());
+        assertEquals("A;B=ü", restored.getStringExtra("macro"));
+        assertEquals(42L, restored.getLongExtra("id", 0));
+        assertEquals("Content grants must not be saved", 0, restored.getFlags());
+
+        assertNull(AppShortcut.fromResult(null, "App"));
+        assertNull(AppShortcut.fromResult(new Intent(), "App"));
+        assertNull(AppShortcut.fromResult(shortcutResult(new Intent(), "Empty"), "App"));
+        assertEquals("App", AppShortcut.fromResult(shortcutResult(launch, " "), "App").name);
+        expectInvalidRule(shortcutStore(), new ShortcutRule("qa_no_shortcut", KeyEvent.KEYCODE_J, CTRL_ALT,
+            ActionCatalog.LAUNCH_SHORTCUT, null, true));
+        expectInvalidRule(shortcutStore(), new ShortcutRule("qa_bad_shortcut", KeyEvent.KEYCODE_J, CTRL_ALT,
+            ActionCatalog.LAUNCH_SHORTCUT, null, true, "https://example.com", "Not an intent"));
+    }
+
+    @SuppressWarnings("deprecation")
+    private Intent shortcutResult(Intent launch, String name) {
+        return new Intent().putExtra(Intent.EXTRA_SHORTCUT_INTENT, launch).putExtra(Intent.EXTRA_SHORTCUT_NAME, name);
+    }
+
+    public void testAppShortcutRunsFromHardwareChord() throws Exception {
+        Intent settings = instrumentation.getTargetContext().getPackageManager()
+            .getLaunchIntentForPackage("com.android.settings");
+        AppShortcut chosen = AppShortcut.fromResult(shortcutResult(settings, "Settings"), "App");
+        shortcutStore().upsert(new ShortcutRule("qa_run_shortcut", KeyEvent.KEYCODE_K, CTRL_ALT,
+            ActionCatalog.LAUNCH_SHORTCUT, null, true, chosen.uri, chosen.name));
+        installHarness();
+        instrumentation.runOnMainSync(() -> editor.requestFocus());
+        try {
+            hardwareChord(37);
+            assertTrue("The saved shortcut must open its app",
+                waitForForegroundPackage("com.android.settings", 5000));
+            assertFalse("Running a shortcut must not enable mouse capture", modeEnabled());
+        } finally {
+            launchActivity();
+        }
+    }
+
     public void testConfiguredMouseHomeRunsOnDownWithoutLongPressFallback() throws Exception {
         shortcutStore().setMouseAction(ActionCatalog.HOME);
         installHarness();

@@ -63,8 +63,11 @@
     <string name="choose_app">起動するアプリを選択</string>
     <string name="choose_action">動作を選択</string>
     <string name="no_launchable_apps">起動できるアプリなし</string>
+    <string name="choose_shortcut">アプリのショートカットを選択</string>
+    <string name="no_shortcut_apps">ショートカットを提供するアプリなし</string>
     <string name="app_missing">アプリなし · 選び直してください</string>
     <string name="launch_app_named">アプリ起動 · %1$s</string>
+    <string name="launch_shortcut_named">ショートカット · %1$s</string>
     <string name="consent_title">ユーザー補助の利用について</string>
     <string name="consent_body">RightPress はユーザー補助 API を使用して、マウスの右クリックと外付けキーボードのショートカットを処理します。サービスが有効であれば、アプリ画面を閉じても動作します。\n\nアクセス・実行\n• 画面要素の階層・位置・対応する動作を確認\n• キー入力イベントを受け取り、登録したショートカットと照合\n• 右クリック・クリック・ホイールを長押し・タッチ・スクロールに変換\n• 指定した戻る・ホーム・通知・アプリ起動の動作を実行\n\n保存・共有\n• 画面内容・入力履歴は保存しません\n• 設定と同意状況のみをこの端末に保存します\n• 外部への送信・共有はありません\n\nAndroid のユーザー補助設定で、いつでもサービスを無効にできます。</string>
     <string name="consent_accept">同意して続行</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">通知を開く</string>
     <string name="action_quick_settings">クイック設定を開く</string>
     <string name="action_launch_app">アプリ起動</string>
+    <string name="action_launch_shortcut">アプリのショートカット起動</string>
     <string name="action_toggle_mouse">マウス変換のオン／オフ</string>
     <string name="description_unknown">非対応の動作</string>
     <string name="description_long_press">ポインター位置を長押し · 非対応の場合は離してからタッチ</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">通知パネルを開く</string>
     <string name="description_quick_settings">クイック設定を開く</string>
     <string name="description_launch_app">選択したアプリを起動</string>
+    <string name="description_launch_shortcut">他のアプリが提供するショートカットを実行</string>
     <string name="description_toggle_mouse">マウスのみ切り替え · キーボード設定は保持</string>
     <string name="error_duplicate_chord">登録済みの組み合わせ · 無効なショートカットも対象</string>
     <string name="error_mouse_action">非対応の右クリック動作</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">ショートカットを保存できません</string>
     <string name="consent_required">先に RightPress アプリでユーザー補助の説明に同意してください</string>
     <string name="error_launch_app">アプリを起動できません · 選び直してください</string>
+    <string name="error_shortcut_unsupported">使用できるショートカットがアプリから返されませんでした</string>
+    <string name="error_launch_shortcut">ショートカットを起動できません · 選び直してください</string>
     <string name="error_action_unavailable">この画面では実行できません</string>
     <string name="overlay_title">RightPress マウス変換</string>
     <string name="stop_mouse">マウス停止</string>

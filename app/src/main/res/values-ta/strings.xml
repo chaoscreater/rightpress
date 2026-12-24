@@ -63,8 +63,11 @@
     <string name="choose_app">திறக்க வேண்டிய ஆப்பைத் தேர்ந்தெடு</string>
     <string name="choose_action">செயலைத் தேர்ந்தெடு</string>
     <string name="no_launchable_apps">திறக்கக்கூடிய ஆப்கள் இல்லை</string>
+    <string name="choose_shortcut">ஆப் ஷார்ட்கட்டைத் தேர்ந்தெடு</string>
+    <string name="no_shortcut_apps">ஷார்ட்கட் வழங்கும் ஆப்கள் இல்லை</string>
     <string name="app_missing">ஆப் கிடைக்கவில்லை · மீண்டும் தேர்ந்தெடுக்கவும்</string>
     <string name="launch_app_named">ஆப்பைத் திற · %1$s</string>
+    <string name="launch_shortcut_named">ஷார்ட்கட் · %1$s</string>
     <string name="consent_title">அணுகல்தன்மை அணுகல்</string>
     <string name="consent_body">மவுஸின் வலது கிளிக் மற்றும் வெளிப்புற விசைப்பலகைக் குறுக்குவிசைகளைச் செயல்படுத்த RightPress அணுகல்தன்மை API ஐப் பயன்படுத்துகிறது. சேவை இயக்கத்தில் இருந்தால், ஆப்பின் திரையை மூடிய பிறகும் இயங்கும்.\n\nஅணுகல் மற்றும் செயல்கள்\n• திரை உறுப்புகளின் படிநிலை, இடம் மற்றும் ஆதரிக்கும் செயல்களைச் சரிபார்க்கும்\n• விசை உள்ளீட்டு நிகழ்வுகளைப் பெற்று, உங்கள் குறுக்குவிசைகளுடன் ஒப்பிடும்\n• வலது கிளிக், கிளிக் மற்றும் சக்கர உள்ளீட்டை நீண்ட அழுத்தம், தொடுதல் மற்றும் உருட்டலாக மாற்றும்\n• நீங்கள் தேர்ந்தெடுத்த பின்செல், முகப்பு, அறிவிப்புகள் மற்றும் ஆப் திறக்கும் செயல்களைச் செய்யும்\n\nசேமிப்பும் பகிர்வும்\n• திரை உள்ளடக்கம் அல்லது உள்ளீட்டு வரலாற்றைச் சேமிக்காது\n• அமைப்புகளையும் ஒப்புதலையும் மட்டும் இந்தச் சாதனத்தில் சேமிக்கும்\n• வெளியில் அனுப்புவதோ பகிர்வதோ இல்லை\n\nAndroid அணுகல்தன்மை அமைப்புகளில் எப்போது வேண்டுமானாலும் சேவையை நிறுத்தலாம்.</string>
     <string name="consent_accept">ஒப்புக்கொண்டு தொடரவும்</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">அறிவிப்புகளைத் திற</string>
     <string name="action_quick_settings">விரைவு அமைப்புகளைத் திற</string>
     <string name="action_launch_app">ஆப்பைத் திற</string>
+    <string name="action_launch_shortcut">ஆப் ஷார்ட்கட்டைத் திற</string>
     <string name="action_toggle_mouse">மவுஸ் மாற்றத்தை இயக்கு / நிறுத்து</string>
     <string name="description_unknown">ஆதரிக்கப்படாத செயல்</string>
     <string name="description_long_press">சுட்டி இருக்கும் இடத்தில் நீண்ட அழுத்தம் · ஆதரிக்காவிட்டால் விட்ட பிறகு தொடுதல்</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">அறிவிப்புப் பலகையைத் திற</string>
     <string name="description_quick_settings">விரைவு அமைப்புகளைத் திற</string>
     <string name="description_launch_app">தேர்ந்தெடுத்த ஆப்பைத் திற</string>
+    <string name="description_launch_shortcut">வேறு ஆப் வழங்கும் ஷார்ட்கட்டை இயக்கு</string>
     <string name="description_toggle_mouse">மவுஸ் பயன்முறையை மட்டும் மாற்றும் · விசைப்பலகை அமைப்புகள் மாறாது</string>
     <string name="error_duplicate_chord">சேர்க்கை ஏற்கெனவே ஒதுக்கப்பட்டுள்ளது · நிறுத்திய குறுக்குவிசைகளும் அடங்கும்</string>
     <string name="error_mouse_action">ஆதரிக்கப்படாத வலது கிளிக் செயல்</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">குறுக்குவிசையைச் சேமிக்க முடியவில்லை</string>
     <string name="consent_required">முதலில் RightPress ஆப்பில் அணுகல்தன்மை விளக்கத்தை ஏற்கவும்</string>
     <string name="error_launch_app">ஆப்பைத் திறக்க முடியவில்லை · மீண்டும் தேர்ந்தெடுக்கவும்</string>
+    <string name="error_shortcut_unsupported">இந்த ஆப் பயன்படுத்தக்கூடிய ஷார்ட்கட்டைத் தரவில்லை</string>
+    <string name="error_launch_shortcut">ஷார்ட்கட்டைத் திறக்க முடியவில்லை · மீண்டும் தேர்ந்தெடுக்கவும்</string>
     <string name="error_action_unavailable">இந்தத் திரையில் செயலை இயக்க முடியாது</string>
     <string name="overlay_title">RightPress மவுஸ் மாற்றம்</string>
     <string name="stop_mouse">மவுஸை நிறுத்து</string>

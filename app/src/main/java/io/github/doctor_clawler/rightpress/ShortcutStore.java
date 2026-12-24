@@ -44,7 +44,9 @@ public final class ShortcutStore {
                     entry.optInt("keyCode", KeyEvent.KEYCODE_UNKNOWN), entry.optInt("modifiers", 0),
                     entry.optString("actionId", ""),
                     entry.isNull("packageName") ? null : entry.optString("packageName", null),
-                    entry.optBoolean("enabled", true));
+                    entry.optBoolean("enabled", true),
+                    entry.isNull("shortcutUri") ? null : entry.optString("shortcutUri", null),
+                    entry.isNull("shortcutName") ? null : entry.optString("shortcutName", null));
                 String chord = rule.keyCode + ":" + rule.modifiers;
                 if (validationError(rule) == null && !ids.contains(rule.id) && !chords.contains(chord)) {
                     ids.add(rule.id);
@@ -169,6 +171,10 @@ public final class ShortcutStore {
                     || !rule.packageName.matches("[A-Za-z_][A-Za-z0-9_]*(\\.[A-Za-z_][A-Za-z0-9_]*)*"))) {
             return context.getString(R.string.error_choose_app);
         }
+        if (ActionCatalog.LAUNCH_SHORTCUT.equals(rule.actionId)
+                && (rule.shortcutName == null || AppShortcut.parse(rule.shortcutUri) == null)) {
+            return context.getString(R.string.choose_shortcut);
+        }
         return null;
     }
 
@@ -193,6 +199,9 @@ public final class ShortcutStore {
                 entry.put("actionId", rule.actionId);
                 entry.put("packageName", rule.packageName == null ? JSONObject.NULL : rule.packageName);
                 entry.put("enabled", rule.enabled);
+                // Written only when used, so existing rules keep their saved form.
+                if (rule.shortcutUri != null) entry.put("shortcutUri", rule.shortcutUri);
+                if (rule.shortcutName != null) entry.put("shortcutName", rule.shortcutName);
                 entries.put(entry);
             }
         } catch (JSONException ex) {

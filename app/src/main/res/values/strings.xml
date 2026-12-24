@@ -66,8 +66,11 @@
     <string name="choose_app">Choose app to launch</string>
     <string name="choose_action">Choose action</string>
     <string name="no_launchable_apps">No apps available to launch</string>
+    <string name="choose_shortcut">Choose app shortcut</string>
+    <string name="no_shortcut_apps">No apps offer shortcuts</string>
     <string name="app_missing">App unavailable · choose again</string>
     <string name="launch_app_named">Launch app · %1$s</string>
+    <string name="launch_shortcut_named">Shortcut · %1$s</string>
     <string name="consent_title">Accessibility access</string>
     <string name="consent_body">RightPress uses the Accessibility API to handle mouse right-clicks and external keyboard shortcuts. It works while the service is enabled, even after you close the app screen.\n\nAccess and actions\n• Check screen element hierarchy, positions and supported actions\n• Receive key events and match them against your shortcuts\n• Convert right-clicks, clicks and wheel input to long presses, touch and scrolling\n• Run your selected Back, Home, notifications and app launch actions\n\nStorage and sharing\n• Never store screen content or input history\n• Store only settings and consent on this device\n• No external transmission or sharing\n\nYou can turn off the service at any time in Android accessibility settings.</string>
     <string name="consent_accept">Agree and continue</string>
@@ -87,6 +90,7 @@
     <string name="action_notifications">Open notifications</string>
     <string name="action_quick_settings">Open quick settings</string>
     <string name="action_launch_app">Launch app</string>
+    <string name="action_launch_shortcut">Launch app shortcut</string>
     <string name="action_toggle_mouse">Toggle mouse remapping</string>
     <string name="description_unknown">Unsupported action</string>
     <string name="description_long_press">Long press at the pointer · touch on release if unsupported</string>
@@ -96,6 +100,7 @@
     <string name="description_notifications">Open the notification panel</string>
     <string name="description_quick_settings">Open quick settings</string>
     <string name="description_launch_app">Launch the selected app</string>
+    <string name="description_launch_shortcut">Run a shortcut provided by another app</string>
     <string name="description_toggle_mouse">Toggle mouse mode only · keep keyboard settings</string>
     <string name="error_duplicate_chord">Combination already assigned · includes disabled shortcuts</string>
     <string name="error_mouse_action">Unsupported right-click action</string>
@@ -109,6 +114,8 @@
     <string name="error_save_shortcut">Could not save shortcut</string>
     <string name="consent_required">First accept the accessibility disclosure in RightPress</string>
     <string name="error_launch_app">Could not launch app · choose it again</string>
+    <string name="error_shortcut_unsupported">This app did not return a usable shortcut</string>
+    <string name="error_launch_shortcut">Could not launch shortcut · choose it again</string>
     <string name="error_action_unavailable">Action unavailable on this screen</string>
     <string name="overlay_title">RightPress mouse remapping</string>
     <string name="stop_mouse">Stop mouse</string>

@@ -63,8 +63,11 @@
     <string name="choose_app">उघडण्यासाठी ॲप निवडा</string>
     <string name="choose_action">कृती निवडा</string>
     <string name="no_launchable_apps">उघडण्यासाठी ॲप उपलब्ध नाही</string>
+    <string name="choose_shortcut">ॲप शॉर्टकट निवडा</string>
+    <string name="no_shortcut_apps">शॉर्टकट देणारे ॲप उपलब्ध नाही</string>
     <string name="app_missing">ॲप उपलब्ध नाही · पुन्हा निवडा</string>
     <string name="launch_app_named">ॲप उघडा · %1$s</string>
+    <string name="launch_shortcut_named">शॉर्टकट · %1$s</string>
     <string name="consent_title">सुलभतेद्वारे प्रवेश</string>
     <string name="consent_body">RightPress माऊसचे उजवे क्लिक आणि बाह्य कीबोर्डचे शॉर्टकट हाताळण्यासाठी सुलभता API वापरते. सेवा चालू असेपर्यंत ॲपची स्क्रीन बंद केल्यानंतरही ते काम करते.\n\nप्रवेश आणि कृती\n• स्क्रीनवरील घटकांची स्तररचना, जागा आणि समर्थित कृती तपासणे\n• की इव्हेंट स्वीकारून तुमच्या शॉर्टकटशी जुळवणे\n• उजवे क्लिक, क्लिक आणि चाकाचे इनपुट दाबून ठेवणे, स्पर्श आणि स्क्रोलमध्ये बदलणे\n• तुम्ही निवडलेल्या मागे, होम, सूचना आणि ॲप उघडण्याच्या कृती करणे\n\nसाठवण आणि शेअरिंग\n• स्क्रीनवरील मजकूर व इतर सामग्री किंवा इनपुट इतिहास कधीही साठवला जात नाही\n• फक्त सेटिंग्ज आणि संमती या डिव्हाइसवर साठवली जातात\n• बाहेर कोणताही डेटा पाठवला किंवा शेअर केला जात नाही\n\nतुम्ही Android च्या सुलभता सेटिंग्जमध्ये कधीही ही सेवा बंद करू शकता.</string>
     <string name="consent_accept">सहमती द्या आणि पुढे जा</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">सूचना उघडा</string>
     <string name="action_quick_settings">झटपट सेटिंग्ज उघडा</string>
     <string name="action_launch_app">ॲप उघडा</string>
+    <string name="action_launch_shortcut">ॲप शॉर्टकट उघडा</string>
     <string name="action_toggle_mouse">माऊसचे बदललेले काम चालू/बंद करा</string>
     <string name="description_unknown">असमर्थित कृती</string>
     <string name="description_long_press">पॉइंटरच्या जागी दाबून ठेवा · सुविधा नसल्यास सोडल्यानंतर स्पर्श करा</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">सूचना पॅनल उघडा</string>
     <string name="description_quick_settings">झटपट सेटिंग्ज उघडा</string>
     <string name="description_launch_app">निवडलेले ॲप उघडा</string>
+    <string name="description_launch_shortcut">दुसऱ्या ॲपने दिलेला शॉर्टकट चालवा</string>
     <string name="description_toggle_mouse">फक्त माऊस मोड चालू/बंद करा · कीबोर्ड सेटिंग्ज कायम ठेवा</string>
     <string name="error_duplicate_chord">संयोजन आधीच वापरले आहे · बंद शॉर्टकटही समाविष्ट</string>
     <string name="error_mouse_action">उजव्या क्लिकची कृती समर्थित नाही</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">शॉर्टकट जतन करता आला नाही</string>
     <string name="consent_required">आधी RightPress मधील सुलभतेच्या माहितीला संमती द्या</string>
     <string name="error_launch_app">ॲप उघडता आले नाही · पुन्हा निवडा</string>
+    <string name="error_shortcut_unsupported">या ॲपने वापरण्यायोग्य शॉर्टकट दिला नाही</string>
+    <string name="error_launch_shortcut">शॉर्टकट उघडता आला नाही · पुन्हा निवडा</string>
     <string name="error_action_unavailable">या स्क्रीनवर कृती उपलब्ध नाही</string>
     <string name="overlay_title">RightPress माऊसचे काम बदलणे</string>
     <string name="stop_mouse">माऊस बंद करा</string>

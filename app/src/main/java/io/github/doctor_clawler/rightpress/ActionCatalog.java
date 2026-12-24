@@ -11,6 +11,7 @@ public final class ActionCatalog {
     public static final String NOTIFICATIONS = "notifications";
     public static final String QUICK_SETTINGS = "quick_settings";
     public static final String LAUNCH_APP = "launch_app";
+    public static final String LAUNCH_SHORTCUT = "launch_shortcut";
     public static final String TOGGLE_MOUSE = "toggle_mouse";
 
     private ActionCatalog() { }
@@ -25,6 +26,7 @@ public final class ActionCatalog {
             case NOTIFICATIONS: return context.getString(R.string.action_notifications);
             case QUICK_SETTINGS: return context.getString(R.string.action_quick_settings);
             case LAUNCH_APP: return context.getString(R.string.action_launch_app);
+            case LAUNCH_SHORTCUT: return context.getString(R.string.action_launch_shortcut);
             case TOGGLE_MOUSE: return context.getString(R.string.action_toggle_mouse);
             default: return context.getString(R.string.action_unknown);
         }
@@ -40,13 +42,14 @@ public final class ActionCatalog {
             case NOTIFICATIONS: return context.getString(R.string.description_notifications);
             case QUICK_SETTINGS: return context.getString(R.string.description_quick_settings);
             case LAUNCH_APP: return context.getString(R.string.description_launch_app);
+            case LAUNCH_SHORTCUT: return context.getString(R.string.description_launch_shortcut);
             case TOGGLE_MOUSE: return context.getString(R.string.description_toggle_mouse);
             default: return context.getString(R.string.description_unknown);
         }
     }
 
     public static String[] keyboardActions() {
-        return new String[]{BACK, HOME, RECENTS, NOTIFICATIONS, QUICK_SETTINGS, LAUNCH_APP, TOGGLE_MOUSE};
+        return new String[]{BACK, HOME, RECENTS, NOTIFICATIONS, QUICK_SETTINGS, LAUNCH_APP, LAUNCH_SHORTCUT, TOGGLE_MOUSE};
     }
 
     public static String[] mouseActions() {

@@ -63,8 +63,11 @@
     <string name="choose_app">খোলার জন্য অ্যাপ বেছে নিন</string>
     <string name="choose_action">কাজ বেছে নিন</string>
     <string name="no_launchable_apps">খোলার মতো কোনো অ্যাপ নেই</string>
+    <string name="choose_shortcut">অ্যাপের শর্টকাট বেছে নিন</string>
+    <string name="no_shortcut_apps">কোনো অ্যাপ শর্টকাট দেয় না</string>
     <string name="app_missing">অ্যাপ উপলব্ধ নয় · আবার বেছে নিন</string>
     <string name="launch_app_named">অ্যাপ খুলুন · %1$s</string>
+    <string name="launch_shortcut_named">শর্টকাট · %1$s</string>
     <string name="consent_title">অ্যাক্সেসিবিলিটির মাধ্যমে অ্যাক্সেস</string>
     <string name="consent_body">RightPress মাউসের ডান-ক্লিক ও বাহ্যিক কীবোর্ডের শর্টকাট পরিচালনা করতে অ্যাক্সেসিবিলিটি API ব্যবহার করে। পরিষেবা চালু থাকলে অ্যাপের স্ক্রিন বন্ধ করার পরেও এটি কাজ করে।\n\nঅ্যাক্সেস ও কাজ\n• স্ক্রিনের উপাদানগুলোর স্তরবিন্যাস, অবস্থান ও সমর্থিত কাজ যাচাই করা\n• কী-এর ইভেন্ট গ্রহণ করে আপনার শর্টকাটের সঙ্গে মেলানো\n• ডান-ক্লিক, ক্লিক ও চাকার ইনপুটকে দীর্ঘক্ষণ চেপে রাখা, স্পর্শ ও স্ক্রলে রূপান্তর করা\n• আপনার বাছাই করা ফিরে যাওয়া, হোম, বিজ্ঞপ্তি ও অ্যাপ খোলার কাজ করা\n\nসংরক্ষণ ও শেয়ার\n• স্ক্রিনের বিষয়বস্তু বা ইনপুটের ইতিহাস কখনো সংরক্ষণ করা হয় না\n• শুধু সেটিংস ও সম্মতি এই ডিভাইসে সংরক্ষিত থাকে\n• বাইরে কোনো তথ্য পাঠানো বা শেয়ার করা হয় না\n\nAndroid-এর অ্যাক্সেসিবিলিটি সেটিংস থেকে যেকোনো সময় পরিষেবাটি বন্ধ করতে পারেন।</string>
     <string name="consent_accept">সম্মতি দিয়ে এগিয়ে যান</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">বিজ্ঞপ্তি খুলুন</string>
     <string name="action_quick_settings">দ্রুত সেটিংস খুলুন</string>
     <string name="action_launch_app">অ্যাপ খুলুন</string>
+    <string name="action_launch_shortcut">অ্যাপের শর্টকাট চালান</string>
     <string name="action_toggle_mouse">মাউসের কাজ বদল চালু/বন্ধ</string>
     <string name="description_unknown">অসমর্থিত কাজ</string>
     <string name="description_long_press">পয়েন্টারের জায়গায় দীর্ঘক্ষণ চেপে রাখা · সমর্থিত না হলে ছাড়ার পর স্পর্শ</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">বিজ্ঞপ্তি প্যানেল খুলুন</string>
     <string name="description_quick_settings">দ্রুত সেটিংস খুলুন</string>
     <string name="description_launch_app">বাছাই করা অ্যাপ খুলুন</string>
+    <string name="description_launch_shortcut">অন্য অ্যাপের দেওয়া শর্টকাট চালান</string>
     <string name="description_toggle_mouse">শুধু মাউস মোড চালু/বন্ধ · কীবোর্ড সেটিংস বজায় রাখুন</string>
     <string name="error_duplicate_chord">সমন্বয় আগে থেকেই নির্ধারিত · বন্ধ শর্টকাটও অন্তর্ভুক্ত</string>
     <string name="error_mouse_action">ডান-ক্লিকের কাজ সমর্থিত নয়</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">শর্টকাট সংরক্ষণ করা যায়নি</string>
     <string name="consent_required">আগে RightPress-এর অ্যাক্সেসিবিলিটি সংক্রান্ত তথ্যে সম্মতি দিন</string>
     <string name="error_launch_app">অ্যাপ খোলা যায়নি · আবার বেছে নিন</string>
+    <string name="error_shortcut_unsupported">এই অ্যাপ ব্যবহারযোগ্য শর্টকাট দেয়নি</string>
+    <string name="error_launch_shortcut">শর্টকাট চালানো যায়নি · আবার বেছে নিন</string>
     <string name="error_action_unavailable">এই স্ক্রিনে কাজটি উপলব্ধ নয়</string>
     <string name="overlay_title">RightPress মাউসের কাজ বদল</string>
     <string name="stop_mouse">মাউস বন্ধ করুন</string>

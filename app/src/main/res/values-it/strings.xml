@@ -63,8 +63,11 @@
     <string name="choose_app">Scegli app da avviare</string>
     <string name="choose_action">Scegli azione</string>
     <string name="no_launchable_apps">Nessuna app disponibile da avviare</string>
+    <string name="choose_shortcut">Scegli scorciatoia di un’app</string>
+    <string name="no_shortcut_apps">Nessuna app offre scorciatoie</string>
     <string name="app_missing">App non disponibile · scegli di nuovo</string>
     <string name="launch_app_named">Avvia app · %1$s</string>
+    <string name="launch_shortcut_named">Scorciatoia · %1$s</string>
     <string name="consent_title">Accesso tramite accessibilità</string>
     <string name="consent_body">RightPress usa l’API di accessibilità per gestire i clic destri del mouse e le scorciatoie di una tastiera esterna. Funziona finché il servizio è attivo, anche dopo la chiusura della schermata dell’app.\n\nAccesso e azioni\n• Verificare gerarchia, posizioni e azioni supportate degli elementi dello schermo\n• Ricevere eventi dei tasti e confrontarli con le tue scorciatoie\n• Convertire clic destri, clic e rotellina in pressioni prolungate, tocchi e scorrimenti\n• Eseguire le azioni selezionate per Indietro, Home, notifiche e avvio delle app\n\nMemorizzazione e condivisione\n• Non salvare contenuti dello schermo o cronologia degli input\n• Salvare solo impostazioni e consenso su questo dispositivo\n• Nessuna trasmissione o condivisione esterna\n\nPuoi disattivare il servizio in qualsiasi momento nelle impostazioni di accessibilità di Android.</string>
     <string name="consent_accept">Accetta e continua</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">Apri notifiche</string>
     <string name="action_quick_settings">Apri impostazioni rapide</string>
     <string name="action_launch_app">Avvia app</string>
+    <string name="action_launch_shortcut">Avvia scorciatoia di un’app</string>
     <string name="action_toggle_mouse">Attiva/disattiva riassegnazione mouse</string>
     <string name="description_unknown">Azione non supportata</string>
     <string name="description_long_press">Pressione prolungata sul puntatore · tocco al rilascio se non supportata</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">Apri il pannello delle notifiche</string>
     <string name="description_quick_settings">Apri impostazioni rapide</string>
     <string name="description_launch_app">Avvia l’app selezionata</string>
+    <string name="description_launch_shortcut">Esegui una scorciatoia fornita da un’altra app</string>
     <string name="description_toggle_mouse">Attiva/disattiva solo modalità mouse · mantieni impostazioni tastiera</string>
     <string name="error_duplicate_chord">Combinazione già assegnata · incluse le scorciatoie disattivate</string>
     <string name="error_mouse_action">Azione del clic destro non supportata</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">Impossibile salvare la scorciatoia</string>
     <string name="consent_required">Accetta prima l’informativa sull’accessibilità in RightPress</string>
     <string name="error_launch_app">Impossibile avviare l’app · selezionala di nuovo</string>
+    <string name="error_shortcut_unsupported">L’app non ha restituito una scorciatoia utilizzabile</string>
+    <string name="error_launch_shortcut">Impossibile avviare la scorciatoia · selezionala di nuovo</string>
     <string name="error_action_unavailable">Azione non disponibile in questa schermata</string>
     <string name="overlay_title">Riassegnazione mouse RightPress</string>
     <string name="stop_mouse">Disattiva mouse</string>

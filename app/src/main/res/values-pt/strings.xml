@@ -63,8 +63,11 @@
     <string name="choose_app">Escolher app para abrir</string>
     <string name="choose_action">Escolher ação</string>
     <string name="no_launchable_apps">Nenhum app disponível para abrir</string>
+    <string name="choose_shortcut">Escolher atalho de app</string>
+    <string name="no_shortcut_apps">Nenhum app oferece atalhos</string>
     <string name="app_missing">App indisponível · escolha novamente</string>
     <string name="launch_app_named">Abrir app · %1$s</string>
+    <string name="launch_shortcut_named">Atalho · %1$s</string>
     <string name="consent_title">Acesso de acessibilidade</string>
     <string name="consent_body">O RightPress usa a API de acessibilidade para processar cliques direitos do mouse e atalhos de teclados externos. Funciona enquanto o serviço estiver ativado, mesmo após fechar a tela do app.\n\nAcesso e ações\n• Verificar a hierarquia, as posições e as ações suportadas dos elementos da tela\n• Receber eventos de teclas e compará-los com seus atalhos\n• Converter cliques direitos, cliques e rolagem da roda em toques longos, toques e rolagem\n• Executar as ações escolhidas de Voltar, Início, notificações e abertura de apps\n\nArmazenamento e compartilhamento\n• Não armazenar conteúdo da tela ou histórico de entrada\n• Armazenar apenas configurações e consentimento neste dispositivo\n• Não transmitir nem compartilhar dados externamente\n\nVocê pode desativar o serviço a qualquer momento nas configurações de acessibilidade do Android.</string>
     <string name="consent_accept">Concordar e continuar</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">Abrir notificações</string>
     <string name="action_quick_settings">Abrir configurações rápidas</string>
     <string name="action_launch_app">Abrir app</string>
+    <string name="action_launch_shortcut">Abrir atalho de app</string>
     <string name="action_toggle_mouse">Ativar/desativar remapeamento do mouse</string>
     <string name="description_unknown">Ação não suportada</string>
     <string name="description_long_press">Toque longo na posição do ponteiro · toque ao soltar se não houver suporte</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">Abrir o painel de notificações</string>
     <string name="description_quick_settings">Abrir configurações rápidas</string>
     <string name="description_launch_app">Abrir o app selecionado</string>
+    <string name="description_launch_shortcut">Executar um atalho fornecido por outro app</string>
     <string name="description_toggle_mouse">Ativar/desativar apenas o modo mouse · manter configurações do teclado</string>
     <string name="error_duplicate_chord">Combinação já atribuída · inclui atalhos desativados</string>
     <string name="error_mouse_action">Ação do clique direito não suportada</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">Não foi possível salvar o atalho</string>
     <string name="consent_required">Primeiro aceite o aviso de acessibilidade no RightPress</string>
     <string name="error_launch_app">Não foi possível abrir o app · selecione novamente</string>
+    <string name="error_shortcut_unsupported">Este app não retornou um atalho utilizável</string>
+    <string name="error_launch_shortcut">Não foi possível abrir o atalho · selecione novamente</string>
     <string name="error_action_unavailable">Ação indisponível nesta tela</string>
     <string name="overlay_title">Remapeamento do mouse RightPress</string>
     <string name="stop_mouse">Desativar mouse</string>

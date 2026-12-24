@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add a keyboard action that runs a shortcut provided by another app, such as a MacroDroid macro. Existing shortcuts and settings are unchanged.
+
 ## 1.0.3 (versionCode 13) — Google Play production review requested (2026-11-05)
 
 - Add a wheel scroll amount slider in all 31 locales: 10–100% of the previous swipe distance, defaulting to 30%. Apply adjustments immediately and preserve them across app and service restarts.

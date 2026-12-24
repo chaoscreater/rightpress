@@ -26,7 +26,7 @@ Screenshots: 1.0.0 (10) running on the Android emulator in portrait orientation.
 - Wheel scroll amount: adjust in the Mouse tab from 10–100% of the previous swipe distance. Default 30%; changes apply immediately and are saved automatically. 100% restores the previous distance, not native mouse-wheel input.
 
 - **Right-click actions:** long-press, Back, Home, Recents or Notifications.
-- **Keyboard actions:** Back, Home, Recents, Notifications, Quick Settings, launch an app or toggle mouse conversion.
+- **Keyboard actions:** Back, Home, Recents, Notifications, Quick Settings, launch an app, run another app's shortcut (such as a MacroDroid macro) or toggle mouse conversion.
 - Independent mouse and keyboard switches; individual shortcut switches.
 - Local settings, no accounts, advertisements, analytics or network permission.
 - Native Android interface that adapts to portrait, landscape and narrow screens.
@@ -93,6 +93,8 @@ Text uses Android’s system fonts and fallback glyphs. No font files, downloads
 
 Add a rule with `Keyboard → ＋ Add shortcut → Record key combination`, press Ctrl or Alt with another key, choose an action and save. Shift is optional. Esc cancels recording. Duplicate combinations, including disabled rules, are rejected. Meta/Windows, Sym and Fn combinations are not supported.
 
+**Run a shortcut from another app:** choose the action `Launch app shortcut → Choose app shortcut`, pick the app, then select the shortcut on that app's own screen. RightPress lists apps that offer home-screen shortcuts through Android's `CREATE_SHORTCUT` request. It cannot use shortcuts that only the home-screen app may open, such as the long-press menu on an app icon.
+
 - Stop mouse conversion: `Ctrl+Alt+R`, the `Stop mouse` notification action or the mouse switch. The app asks once for notification permission while mouse conversion is active. If declined, use the shortcut or app switch; no floating stop button is shown.
 - Stop configurable shortcuts: turn off `Keyboard shortcuts`. The fixed `Ctrl+Alt+R` toggle remains available.
 - Stop all input handling and withdraw access: disable the service in Android accessibility settings.
@@ -106,6 +108,7 @@ Mouse conversion uses a full-screen transparent accessibility overlay. Left clic
 - Immediate long-press depends on the target app. If it reports success without a visible result, turn off `Instant action` and try the release-based fallback.
 - System/security dialogs, games, device policies and reserved key combinations can restrict actions.
 - App-launch shortcuts support launchable apps visible to RightPress.
+- App shortcuts depend on the other app. One that needs a permission RightPress does not hold, such as direct calling, cannot run.
 - No key-to-key remapping, text expansion, macros or per-app profiles.
 - Physical tablets, Bluetooth/USB input devices, Samsung DeX, split screen, external displays and battery impact still need testing. Individual third-party apps are not guaranteed compatible.
 - Emulator checks, GitHub beta releases and internal-test availability do not establish standard Google Play approval.

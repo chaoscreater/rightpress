@@ -63,8 +63,11 @@
     <string name="choose_app">選擇要啟動的應用程式</string>
     <string name="choose_action">選擇動作</string>
     <string name="no_launchable_apps">沒有可啟動的應用程式</string>
+    <string name="choose_shortcut">選擇應用程式捷徑</string>
+    <string name="no_shortcut_apps">沒有提供捷徑的應用程式</string>
     <string name="app_missing">應用程式無法使用 · 請重新選擇</string>
     <string name="launch_app_named">啟動應用程式 · %1$s</string>
+    <string name="launch_shortcut_named">捷徑 · %1$s</string>
     <string name="consent_title">無障礙存取說明</string>
     <string name="consent_body">RightPress 使用無障礙 API 處理滑鼠右鍵點擊和外接鍵盤快捷鍵。只要服務處於開啟狀態，即使關閉應用程式畫面，也會繼續運作。\n\n存取與動作\n• 檢查畫面元素的階層、位置及支援的動作\n• 接收按鍵事件並與已設定的快捷鍵進行比對\n• 將右鍵點擊、點擊及滾輪輸入轉換為長按、觸控及捲動\n• 執行您指定的返回、主畫面、通知及啟動應用程式動作\n\n儲存與分享\n• 不儲存畫面內容或輸入紀錄\n• 僅在此裝置上儲存設定及同意狀態\n• 不對外傳輸或分享\n\n您可以隨時在 Android 無障礙設定中關閉服務。</string>
     <string name="consent_accept">同意並繼續</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">開啟通知</string>
     <string name="action_quick_settings">開啟快速設定</string>
     <string name="action_launch_app">啟動應用程式</string>
+    <string name="action_launch_shortcut">啟動應用程式捷徑</string>
     <string name="action_toggle_mouse">開啟／關閉滑鼠對應</string>
     <string name="description_unknown">不支援的動作</string>
     <string name="description_long_press">在游標位置長按 · 不支援時放開後模擬觸控</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">開啟通知面板</string>
     <string name="description_quick_settings">開啟快速設定</string>
     <string name="description_launch_app">啟動所選應用程式</string>
+    <string name="description_launch_shortcut">執行其他應用程式提供的捷徑</string>
     <string name="description_toggle_mouse">僅切換滑鼠模式 · 保留鍵盤設定</string>
     <string name="error_duplicate_chord">此組合已指派 · 包含已關閉的快捷鍵</string>
     <string name="error_mouse_action">不支援的右鍵動作</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">無法儲存快捷鍵</string>
     <string name="consent_required">請先在 RightPress 應用程式中同意無障礙存取說明</string>
     <string name="error_launch_app">無法啟動應用程式 · 請重新選擇</string>
+    <string name="error_shortcut_unsupported">此應用程式未傳回可用的捷徑</string>
+    <string name="error_launch_shortcut">無法啟動捷徑 · 請重新選擇</string>
     <string name="error_action_unavailable">目前畫面無法執行此動作</string>
     <string name="overlay_title">RightPress 滑鼠對應</string>
     <string name="stop_mouse">停止滑鼠</string>

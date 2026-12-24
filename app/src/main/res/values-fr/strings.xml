@@ -63,8 +63,11 @@
     <string name="choose_app">Choisir l’application à lancer</string>
     <string name="choose_action">Choisir une action</string>
     <string name="no_launchable_apps">Aucune application à lancer</string>
+    <string name="choose_shortcut">Choisir un raccourci d’application</string>
+    <string name="no_shortcut_apps">Aucune application ne propose de raccourci</string>
     <string name="app_missing">Application indisponible · choisissez à nouveau</string>
     <string name="launch_app_named">Lancer l’application · %1$s</string>
+    <string name="launch_shortcut_named">Raccourci · %1$s</string>
     <string name="consent_title">Accès à l’accessibilité</string>
     <string name="consent_body">RightPress utilise l’API d’accessibilité pour traiter les clics droits de la souris et les raccourcis d’un clavier externe. Il fonctionne tant que le service est activé, même après la fermeture de l’écran de l’application.\n\nAccès et actions\n• Vérifier la hiérarchie, la position et les actions prises en charge des éléments de l’écran\n• Recevoir les événements du clavier et les comparer à vos raccourcis\n• Convertir les clics droits, les clics et la molette en appuis longs, touchers et défilements\n• Exécuter les actions Retour, Accueil, notifications et lancement d’applications que vous avez choisies\n\nStockage et partage\n• Ne jamais stocker le contenu de l’écran ni l’historique des saisies\n• Stocker uniquement les réglages et le consentement sur cet appareil\n• Aucune transmission ni aucun partage externe\n\nVous pouvez désactiver le service à tout moment dans les paramètres d’accessibilité d’Android.</string>
     <string name="consent_accept">Accepter et continuer</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">Ouvrir les notifications</string>
     <string name="action_quick_settings">Ouvrir les réglages rapides</string>
     <string name="action_launch_app">Lancer une application</string>
+    <string name="action_launch_shortcut">Lancer un raccourci d’application</string>
     <string name="action_toggle_mouse">Activer/désactiver la réaffectation de la souris</string>
     <string name="description_unknown">Action non prise en charge</string>
     <string name="description_long_press">Appui long à la position du pointeur · toucher au relâchement si non pris en charge</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">Ouvrir le panneau de notifications</string>
     <string name="description_quick_settings">Ouvrir les réglages rapides</string>
     <string name="description_launch_app">Lancer l’application choisie</string>
+    <string name="description_launch_shortcut">Exécuter un raccourci fourni par une autre application</string>
     <string name="description_toggle_mouse">Activer/désactiver uniquement le mode souris · conserver les réglages du clavier</string>
     <string name="error_duplicate_chord">Combinaison déjà affectée · raccourcis désactivés inclus</string>
     <string name="error_mouse_action">Action du clic droit non prise en charge</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">Impossible d’enregistrer le raccourci</string>
     <string name="consent_required">Acceptez d’abord l’avis d’accessibilité dans RightPress</string>
     <string name="error_launch_app">Impossible de lancer l’application · choisissez-la à nouveau</string>
+    <string name="error_shortcut_unsupported">Cette application n’a pas renvoyé de raccourci utilisable</string>
+    <string name="error_launch_shortcut">Impossible de lancer le raccourci · choisissez-le à nouveau</string>
     <string name="error_action_unavailable">Action indisponible sur cet écran</string>
     <string name="overlay_title">Réaffectation de la souris RightPress</string>
     <string name="stop_mouse">Désactiver la souris</string>

@@ -63,8 +63,11 @@
     <string name="choose_app">Pilih aplikasi untuk dilancarkan</string>
     <string name="choose_action">Pilih tindakan</string>
     <string name="no_launchable_apps">Tiada aplikasi yang boleh dilancarkan</string>
+    <string name="choose_shortcut">Pilih pintasan aplikasi</string>
+    <string name="no_shortcut_apps">Tiada aplikasi yang menawarkan pintasan</string>
     <string name="app_missing">Aplikasi tidak tersedia · pilih semula</string>
     <string name="launch_app_named">Lancarkan aplikasi · %1$s</string>
+    <string name="launch_shortcut_named">Pintasan · %1$s</string>
     <string name="consent_title">Akses melalui kebolehaksesan</string>
     <string name="consent_body">RightPress menggunakan Accessibility API untuk mengendalikan klik kanan tetikus dan pintasan papan kekunci luaran. Ia berfungsi selagi perkhidmatan diaktifkan, walaupun selepas skrin aplikasi ditutup.\n\nAkses dan tindakan\n• Semak hierarki, kedudukan dan tindakan yang disokong oleh elemen skrin\n• Terima peristiwa kekunci dan padankan dengan pintasan anda\n• Tukar klik kanan, klik dan roda tetikus kepada tekan lama, sentuhan dan tatal\n• Jalankan tindakan Kembali, Utama, pemberitahuan dan pelancaran aplikasi yang anda pilih\n\nPenyimpanan dan perkongsian\n• Kandungan skrin dan sejarah input tidak pernah disimpan\n• Hanya tetapan dan persetujuan disimpan pada peranti ini\n• Tiada penghantaran atau perkongsian ke luar peranti\n\nAnda boleh mematikan perkhidmatan pada bila-bila masa dalam tetapan kebolehaksesan Android.</string>
     <string name="consent_accept">Setuju dan teruskan</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">Buka pemberitahuan</string>
     <string name="action_quick_settings">Buka tetapan pantas</string>
     <string name="action_launch_app">Lancarkan aplikasi</string>
+    <string name="action_launch_shortcut">Lancarkan pintasan aplikasi</string>
     <string name="action_toggle_mouse">Hidupkan/matikan perubahan fungsi tetikus</string>
     <string name="description_unknown">Tindakan tidak disokong</string>
     <string name="description_long_press">Tekan lama pada penuding · sentuh apabila dilepaskan jika tidak disokong</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">Buka panel pemberitahuan</string>
     <string name="description_quick_settings">Buka tetapan pantas</string>
     <string name="description_launch_app">Lancarkan aplikasi yang dipilih</string>
+    <string name="description_launch_shortcut">Jalankan pintasan yang disediakan aplikasi lain</string>
     <string name="description_toggle_mouse">Tukar mod tetikus sahaja · kekalkan tetapan papan kekunci</string>
     <string name="error_duplicate_chord">Gabungan sudah ditetapkan · termasuk pintasan yang dimatikan</string>
     <string name="error_mouse_action">Tindakan klik kanan tidak disokong</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">Pintasan tidak dapat disimpan</string>
     <string name="consent_required">Terima dahulu penjelasan kebolehaksesan dalam RightPress</string>
     <string name="error_launch_app">Aplikasi tidak dapat dilancarkan · pilih semula</string>
+    <string name="error_shortcut_unsupported">Aplikasi ini tidak memberikan pintasan yang boleh digunakan</string>
+    <string name="error_launch_shortcut">Pintasan tidak dapat dilancarkan · pilih semula</string>
     <string name="error_action_unavailable">Tindakan tidak tersedia pada skrin ini</string>
     <string name="overlay_title">Perubahan fungsi tetikus RightPress</string>
     <string name="stop_mouse">Matikan tetikus</string>

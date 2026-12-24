@@ -63,8 +63,11 @@
     <string name="choose_app">తెరవాల్సిన యాప్‌ను ఎంచుకోండి</string>
     <string name="choose_action">చర్యను ఎంచుకోండి</string>
     <string name="no_launchable_apps">తెరవగల యాప్‌లు లేవు</string>
+    <string name="choose_shortcut">యాప్ షార్ట్‌కట్‌ను ఎంచుకోండి</string>
+    <string name="no_shortcut_apps">షార్ట్‌కట్‌లు అందించే యాప్‌లు లేవు</string>
     <string name="app_missing">యాప్ అందుబాటులో లేదు · మళ్లీ ఎంచుకోండి</string>
     <string name="launch_app_named">యాప్‌ను తెరువు · %1$s</string>
+    <string name="launch_shortcut_named">షార్ట్‌కట్ · %1$s</string>
     <string name="consent_title">యాక్సెసిబిలిటీ యాక్సెస్</string>
     <string name="consent_body">మౌస్ రైట్-క్లిక్‌లు, బాహ్య కీబోర్డ్ షార్ట్‌కట్‌లను నిర్వహించడానికి RightPress యాక్సెసిబిలిటీ API ను ఉపయోగిస్తుంది. సేవ ఆన్‌లో ఉన్నంతవరకు, యాప్ స్క్రీన్‌ను మూసివేసినా పనిచేస్తుంది.\n\nయాక్సెస్ మరియు చర్యలు\n• స్క్రీన్ అంశాల క్రమం, స్థానాలు, మద్దతు ఉన్న చర్యలను తనిఖీ చేస్తుంది\n• కీ ఈవెంట్‌లను స్వీకరించి మీ షార్ట్‌కట్‌లతో పోలుస్తుంది\n• రైట్-క్లిక్‌లు, క్లిక్‌లు, వీల్ ఇన్‌పుట్‌ను ఎక్కువసేపు నొక్కడం, టచ్, స్క్రోలింగ్‌గా మారుస్తుంది\n• మీరు ఎంచుకున్న వెనుకకు, హోమ్, నోటిఫికేషన్‌లు, యాప్ తెరిచే చర్యలను అమలు చేస్తుంది\n\nనిల్వ మరియు భాగస్వామ్యం\n• స్క్రీన్ కంటెంట్ లేదా ఇన్‌పుట్ చరిత్రను నిల్వ చేయదు\n• సెట్టింగ్‌లు, సమ్మతిని మాత్రమే ఈ పరికరంలో నిల్వ చేస్తుంది\n• బయటకు పంపడం లేదా షేర్ చేయడం ఉండదు\n\nAndroid యాక్సెసిబిలిటీ సెట్టింగ్‌లలో ఎప్పుడైనా సేవను ఆఫ్ చేయవచ్చు.</string>
     <string name="consent_accept">అంగీకరించి కొనసాగించండి</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">నోటిఫికేషన్‌లను తెరువు</string>
     <string name="action_quick_settings">త్వరిత సెట్టింగ్‌లను తెరువు</string>
     <string name="action_launch_app">యాప్‌ను తెరువు</string>
+    <string name="action_launch_shortcut">యాప్ షార్ట్‌కట్‌ను తెరువు</string>
     <string name="action_toggle_mouse">మౌస్ రీమ్యాపింగ్‌ను ఆన్ / ఆఫ్ చేయి</string>
     <string name="description_unknown">మద్దతు లేని చర్య</string>
     <string name="description_long_press">పాయింటర్ స్థానంలో ఎక్కువసేపు నొక్కుతుంది · మద్దతు లేకపోతే వదిలిన తర్వాత టచ్</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">నోటిఫికేషన్ ప్యానెల్‌ను తెరువు</string>
     <string name="description_quick_settings">త్వరిత సెట్టింగ్‌లను తెరువు</string>
     <string name="description_launch_app">ఎంచుకున్న యాప్‌ను తెరువు</string>
+    <string name="description_launch_shortcut">మరో యాప్ అందించే షార్ట్‌కట్‌ను అమలు చేయి</string>
     <string name="description_toggle_mouse">మౌస్ మోడ్‌ను మాత్రమే మారుస్తుంది · కీబోర్డ్ సెట్టింగ్‌లు అలాగే ఉంటాయి</string>
     <string name="error_duplicate_chord">ఈ కలయిక ఇప్పటికే కేటాయించబడింది · ఆఫ్ చేసిన షార్ట్‌కట్‌లు కూడా లెక్కలోకి వస్తాయి</string>
     <string name="error_mouse_action">మద్దతు లేని రైట్-క్లిక్ చర్య</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">షార్ట్‌కట్‌ను సేవ్ చేయలేకపోయింది</string>
     <string name="consent_required">ముందుగా RightPress యాప్‌లో యాక్సెసిబిలిటీ వివరణకు అంగీకరించండి</string>
     <string name="error_launch_app">యాప్‌ను తెరవలేకపోయింది · మళ్లీ ఎంచుకోండి</string>
+    <string name="error_shortcut_unsupported">ఈ యాప్ ఉపయోగించగల షార్ట్‌కట్‌ను ఇవ్వలేదు</string>
+    <string name="error_launch_shortcut">షార్ట్‌కట్‌ను తెరవలేకపోయింది · మళ్లీ ఎంచుకోండి</string>
     <string name="error_action_unavailable">ఈ స్క్రీన్‌లో చర్య అందుబాటులో లేదు</string>
     <string name="overlay_title">RightPress మౌస్ రీమ్యాపింగ్</string>
     <string name="stop_mouse">మౌస్‌ను ఆపు</string>

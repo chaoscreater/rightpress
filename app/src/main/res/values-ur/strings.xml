@@ -63,8 +63,11 @@
     <string name="choose_app">کھولنے کے لیے ایپ منتخب کریں</string>
     <string name="choose_action">عمل منتخب کریں</string>
     <string name="no_launchable_apps">کھولنے کے لیے کوئی ایپ دستیاب نہیں</string>
+    <string name="choose_shortcut">ایپ شارٹ کٹ منتخب کریں</string>
+    <string name="no_shortcut_apps">کوئی ایپ شارٹ کٹ فراہم نہیں کرتی</string>
     <string name="app_missing">ایپ دستیاب نہیں · دوبارہ منتخب کریں</string>
     <string name="launch_app_named">ایپ کھولیں · %1$s</string>
+    <string name="launch_shortcut_named">شارٹ کٹ · %1$s</string>
     <string name="consent_title">رسائی کی سہولت کا استعمال</string>
     <string name="consent_body">RightPress ماؤس کے دائیں کلک اور بیرونی کی بورڈ کے شارٹ کٹس کے لیے Accessibility API استعمال کرتا ہے۔ جب تک سروس فعال ہو یہ کام کرتا رہتا ہے، چاہے آپ ایپ کی اسکرین بند کر دیں۔\n\nرسائی اور اعمال\n• اسکرین کے عناصر کی درجہ بندی، جگہ اور دستیاب اعمال جانچنا\n• کلیدوں کے واقعات وصول کرکے آپ کے شارٹ کٹس سے ملانا\n• دائیں کلک، کلک اور وہیل کو طویل دبانے، ٹچ اور اسکرول میں بدلنا\n• آپ کے منتخب کردہ واپس، ہوم، اطلاعات اور ایپ کھولنے کے اعمال چلانا\n\nذخیرہ اور اشتراک\n• اسکرین کا مواد یا ان پٹ کی تاریخ کبھی محفوظ نہیں ہوتی\n• صرف ترتیبات اور رضامندی اس آلے پر محفوظ ہوتی ہیں\n• باہر کوئی ارسال یا اشتراک نہیں\n\nآپ Android کی رسائی کی ترتیبات میں کسی بھی وقت سروس بند کر سکتے ہیں۔</string>
     <string name="consent_accept">متفق ہوں اور جاری رکھیں</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">اطلاعات کھولیں</string>
     <string name="action_quick_settings">فوری ترتیبات کھولیں</string>
     <string name="action_launch_app">ایپ کھولیں</string>
+    <string name="action_launch_shortcut">ایپ شارٹ کٹ چلائیں</string>
     <string name="action_toggle_mouse">ماؤس کے اعمال کی تبدیلی فعال یا بند کریں</string>
     <string name="description_unknown">غیر معاون عمل</string>
     <string name="description_long_press">پوائنٹر کی جگہ طویل دبائیں · سہولت نہ ہو تو چھوڑنے پر ٹچ</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">اطلاعات کا پینل کھولیں</string>
     <string name="description_quick_settings">فوری ترتیبات کھولیں</string>
     <string name="description_launch_app">منتخب ایپ کھولیں</string>
+    <string name="description_launch_shortcut">دوسری ایپ کا فراہم کردہ شارٹ کٹ چلائیں</string>
     <string name="description_toggle_mouse">صرف ماؤس موڈ بدلیں · کی بورڈ کی ترتیبات برقرار رکھیں</string>
     <string name="error_duplicate_chord">مجموعہ پہلے سے مقرر ہے · بند شارٹ کٹس بھی شامل ہیں</string>
     <string name="error_mouse_action">دائیں کلک کا عمل دستیاب نہیں</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">شارٹ کٹ محفوظ نہ ہو سکا</string>
     <string name="consent_required">پہلے RightPress میں رسائی کی سہولت کی وضاحت سے اتفاق کریں</string>
     <string name="error_launch_app">ایپ کھل نہ سکی · دوبارہ منتخب کریں</string>
+    <string name="error_shortcut_unsupported">اس ایپ نے قابلِ استعمال شارٹ کٹ نہیں دیا</string>
+    <string name="error_launch_shortcut">شارٹ کٹ نہ چل سکا · دوبارہ منتخب کریں</string>
     <string name="error_action_unavailable">اس اسکرین پر یہ عمل دستیاب نہیں</string>
     <string name="overlay_title">RightPress ماؤس کے اعمال کی تبدیلی</string>
     <string name="stop_mouse">ماؤس بند کریں</string>

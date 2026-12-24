@@ -64,8 +64,11 @@
     <string name="choose_app">실행할 앱 선택</string>
     <string name="choose_action">동작 선택</string>
     <string name="no_launchable_apps">실행 가능한 앱 없음</string>
+    <string name="choose_shortcut">앱 바로가기 선택</string>
+    <string name="no_shortcut_apps">바로가기를 제공하는 앱 없음</string>
     <string name="app_missing">앱 없음 · 다시 선택</string>
     <string name="launch_app_named">앱 실행 · %1$s</string>
+    <string name="launch_shortcut_named">바로가기 · %1$s</string>
     <string name="consent_title">접근성 사용 안내</string>
     <string name="consent_body">RightPress는 접근성 API로 마우스 우클릭과 외장 키보드 단축키를 처리합니다. 앱 화면을 닫아도 서비스가 켜져 있으면 작동합니다.\n\n접근·실행\n• 화면 요소의 계층·위치·지원 동작 확인\n• 키 입력 이벤트를 받아 등록한 단축키와 비교\n• 우클릭·클릭·휠을 길게 누르기·터치·스크롤로 변환\n• 지정한 뒤로·홈·알림·앱 실행 동작 수행\n\n저장·전송\n• 화면 내용·입력 기록 저장 안 함\n• 설정과 동의 여부만 이 기기에 저장\n• 외부 전송·공유 없음\n\nAndroid 접근성 설정에서 언제든 서비스를 끌 수 있습니다.</string>
     <string name="consent_accept">동의하고 계속</string>
@@ -85,6 +88,7 @@
     <string name="action_notifications">알림 열기</string>
     <string name="action_quick_settings">빠른 설정 열기</string>
     <string name="action_launch_app">앱 실행</string>
+    <string name="action_launch_shortcut">앱 바로가기 실행</string>
     <string name="action_toggle_mouse">마우스 변환 켜기/끄기</string>
     <string name="description_unknown">지원하지 않는 동작</string>
     <string name="description_long_press">포인터 위치 길게 누르기 · 미지원 시 버튼을 뗀 뒤 터치</string>
@@ -94,6 +98,7 @@
     <string name="description_notifications">알림 패널 열기</string>
     <string name="description_quick_settings">빠른 설정 열기</string>
     <string name="description_launch_app">선택한 앱 실행</string>
+    <string name="description_launch_shortcut">다른 앱이 제공하는 바로가기 실행</string>
     <string name="description_toggle_mouse">마우스만 켜기/끄기 · 키보드 설정 유지</string>
     <string name="error_duplicate_chord">이미 등록된 조합 · 꺼진 단축키 포함</string>
     <string name="error_mouse_action">지원하지 않는 우클릭 동작</string>
@@ -107,6 +112,8 @@
     <string name="error_save_shortcut">단축키 저장 실패</string>
     <string name="consent_required">RightPress 앱에서 접근성 안내에 먼저 동의하세요</string>
     <string name="error_launch_app">앱 실행 실패 · 앱 다시 선택</string>
+    <string name="error_shortcut_unsupported">앱에서 사용할 수 있는 바로가기를 받지 못함</string>
+    <string name="error_launch_shortcut">바로가기 실행 실패 · 다시 선택</string>
     <string name="error_action_unavailable">현재 화면에서 실행 불가</string>
     <string name="overlay_title">RightPress 마우스 변환</string>
     <string name="stop_mouse">마우스 끄기</string>

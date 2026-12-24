@@ -45,7 +45,7 @@ import java.util.UUID;
 
 /** Local settings UI. Input is recorded only while the explicit recorder is active. */
 public final class MainActivity extends Activity {
-    private static final int REQUEST_NOTIFICATIONS = 10;
+    private static final int REQUEST_NOTIFICATIONS = 10, REQUEST_SHORTCUT = 11;
     private static final String PRIVACY_POLICY_URL = "https://github.com/WithClawler/rightpress/blob/main/PRIVACY.md";
     private static final int INK = 0xFFF0F2F5, MUTED = 0xFFA3ABB7, BLUE = 0xFF4B82FF;
     private static final int BG = 0xFF14171C, RAIL = 0xFF0F1217, LINE = 0xFF343B46;
@@ -65,6 +65,8 @@ public final class MainActivity extends Activity {
     private boolean refreshing;
     private boolean resumed;
     private Editor editor;
+    /** The unsaved rule while another app's shortcut screen is open; it outlives the closed editor. */
+    private Bundle shortcutDraft;
     private AlertDialog consentDialog;
     private AlertDialog accessibilitySetupDialog;
     private AlertDialog languageDialog;
@@ -76,6 +78,7 @@ public final class MainActivity extends Activity {
         super.onCreate(state);
         store = new ShortcutStore(this);
         selectedTab = state == null ? 0 : state.getInt("tab", 0);
+        shortcutDraft = state == null ? null : state.getBundle("shortcut_draft");
         int width = getResources().getConfiguration().screenWidthDp;
         tablet = width >= 600;
         wide = width >= 1100;
@@ -181,6 +184,7 @@ public final class MainActivity extends Activity {
 
     @Override protected void onSaveInstanceState(Bundle out) {
         out.putInt("tab", selectedTab);
+        out.putBundle("shortcut_draft", shortcutDraft);
         super.onSaveInstanceState(out);
     }
     @Override protected void onResume() {
@@ -440,7 +444,7 @@ public final class MainActivity extends Activity {
             Switch enabled = toggle(getString(R.string.enable_shortcut_accessibility, bidi(ShortcutStore.chordLabel(rule.keyCode, rule.modifiers))));
             enabled.setChecked(rule.enabled);
             enabled.setOnCheckedChangeListener((v, checked) -> {
-                store.upsert(new ShortcutRule(rule.id, rule.keyCode, rule.modifiers, rule.actionId, rule.packageName, checked));
+                store.upsert(rule.withEnabled(checked));
                 ((TextView) details.getChildAt(0)).setTextColor(checked ? INK : MUTED);
             });
             item.addView(enabled, new LinearLayout.LayoutParams(dp(56), dp(48)));
@@ -478,24 +482,31 @@ public final class MainActivity extends Activity {
 
     private void openEditor(ShortcutRule rule) {
         if (editor != null) return;
-        editor = new Editor(rule);
+        editor = new Editor(rule, null);
         editor.show();
     }
 
     private final class Editor {
         final ShortcutRule original;
         final AlertDialog dialog;
-        final Button record, action, app;
+        final Button record, action, app, shortcut;
         final TextView hint, error;
         int key, modifiers;
-        String actionId, packageName;
+        String actionId, packageName, shortcutUri, shortcutName;
         boolean recording;
-        Editor(ShortcutRule rule) {
+        Editor(ShortcutRule rule, Bundle draft) {
             original = rule;
             key = rule == null ? KeyEvent.KEYCODE_UNKNOWN : rule.keyCode;
             modifiers = rule == null ? 0 : rule.modifiers;
             actionId = rule == null ? ActionCatalog.BACK : rule.actionId;
             packageName = rule == null ? null : rule.packageName;
+            shortcutUri = rule == null ? null : rule.shortcutUri;
+            shortcutName = rule == null ? null : rule.shortcutName;
+            if (draft != null) {
+                key = draft.getInt("key"); modifiers = draft.getInt("modifiers");
+                actionId = draft.getString("action"); packageName = draft.getString("package");
+                shortcutUri = draft.getString("shortcut_uri"); shortcutName = draft.getString("shortcut_name");
+            }
             LinearLayout form = column();
             form.setPadding(dp(16), dp(8), dp(16), dp(12));
             form.addView(text(getString(R.string.editor_chord), 14, MUTED, true)); gap(form, 8);
@@ -510,6 +521,9 @@ public final class MainActivity extends Activity {
             app = button("", SURFACE, INK);
             app.setOnClickListener(v -> { setRecording(false); update(); chooseApp(this); });
             form.addView(app, fill());
+            shortcut = button("", SURFACE, INK);
+            shortcut.setOnClickListener(v -> { setRecording(false); update(); chooseShortcut(this); });
+            form.addView(shortcut, fill());
             error = text("", 14, 0xFFFFB4AB, false);
             error.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
             record.setOnClickListener(v -> { setRecording(true); error.setText(""); update(); record.requestFocus(); });
@@ -546,8 +560,10 @@ public final class MainActivity extends Activity {
             dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(v -> {
                 setRecording(false); update();
                 try {
+                    boolean usesShortcut = ActionCatalog.LAUNCH_SHORTCUT.equals(actionId);
                     store.upsert(new ShortcutRule(original == null ? UUID.randomUUID().toString() : original.id,
-                            key, modifiers, actionId, packageName, original == null || original.enabled));
+                            key, modifiers, actionId, packageName, original == null || original.enabled,
+                            usesShortcut ? shortcutUri : null, usesShortcut ? shortcutName : null));
                     dialog.dismiss(); render();
                 } catch (IllegalArgumentException invalid) { error.setText(invalid.getMessage()); }
             });
@@ -557,15 +573,26 @@ public final class MainActivity extends Activity {
             MouseLongPressService svc = MouseLongPressService.getInstance();
             if (svc != null) svc.setShortcutRecording(active);
         }
+        Bundle draft() {
+            Bundle draft = new Bundle();
+            draft.putString("id", original == null ? null : original.id);
+            draft.putInt("key", key); draft.putInt("modifiers", modifiers);
+            draft.putString("action", actionId); draft.putString("package", packageName);
+            draft.putString("shortcut_uri", shortcutUri); draft.putString("shortcut_name", shortcutName);
+            return draft;
+        }
         void update() {
             record.setText(recording ? getString(R.string.recording_chord) : key == KeyEvent.KEYCODE_UNKNOWN ? getString(R.string.record_chord) : getString(R.string.record_chord_again, bidi(ShortcutStore.chordLabel(key, modifiers))));
             hint.setText(recording ? getString(R.string.recording_hint) : getString(R.string.external_keyboard_hint));
             action.setText(ActionCatalog.title(MainActivity.this, actionId) + "  ›");
             app.setVisibility(ActionCatalog.LAUNCH_APP.equals(actionId) ? View.VISIBLE : View.GONE);
             app.setText(packageName == null ? getString(R.string.choose_app) + "  ›" : appLabel(packageName) + "  ›");
+            shortcut.setVisibility(ActionCatalog.LAUNCH_SHORTCUT.equals(actionId) ? View.VISIBLE : View.GONE);
+            shortcut.setText((shortcutUri == null ? getString(R.string.choose_shortcut) : shortcutName) + "  ›");
             Button save = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
             if (save != null) save.setEnabled(!recording && key != KeyEvent.KEYCODE_UNKNOWN
-                    && (!ActionCatalog.LAUNCH_APP.equals(actionId) || packageName != null));
+                    && (!ActionCatalog.LAUNCH_APP.equals(actionId) || packageName != null)
+                    && (!ActionCatalog.LAUNCH_SHORTCUT.equals(actionId) || shortcutUri != null));
         }
     }
 
@@ -592,6 +619,60 @@ public final class MainActivity extends Activity {
         else picker.setItems(labels, (d, which) -> { target.packageName = apps.get(which)[1]; target.update(); });
         styleDialog(picker.show());
     }
+    /** Lists the apps that offer home-screen shortcuts, then lets the chosen app build one. */
+    private void chooseShortcut(Editor target) {
+        List<ResolveInfo> providers = new ArrayList<>();
+        List<String> labels = new ArrayList<>();
+        for (ResolveInfo candidate : getPackageManager().queryIntentActivities(new Intent(Intent.ACTION_CREATE_SHORTCUT), 0)) {
+            String permission = candidate.activityInfo.permission;
+            if (candidate.activityInfo.exported && (permission == null
+                    || checkSelfPermission(permission) == android.content.pm.PackageManager.PERMISSION_GRANTED)) providers.add(candidate);
+        }
+        Collator collator = Collator.getInstance(getResources().getConfiguration().getLocales().get(0));
+        providers.sort((a, b) -> collator.compare(shortcutProviderLabel(a), shortcutProviderLabel(b)));
+        for (ResolveInfo provider : providers) labels.add(shortcutProviderLabel(provider));
+        AlertDialog.Builder picker = new AlertDialog.Builder(this).setTitle(getString(R.string.choose_shortcut)).setNegativeButton(getString(R.string.cancel), null);
+        if (providers.isEmpty()) picker.setMessage(getString(R.string.no_shortcut_apps));
+        else picker.setItems(labels.toArray(new String[0]), (d, which) -> requestShortcut(target, providers.get(which)));
+        styleDialog(picker.show());
+    }
+    private String shortcutProviderLabel(ResolveInfo provider) {
+        String app = provider.activityInfo.applicationInfo.loadLabel(getPackageManager()).toString();
+        String screen = provider.loadLabel(getPackageManager()).toString();
+        return app.equals(screen) ? app : app + " · " + screen;
+    }
+    private void requestShortcut(Editor target, ResolveInfo provider) {
+        Bundle draft = target.draft();
+        draft.putString("provider", shortcutProviderLabel(provider));
+        Intent request = new Intent(Intent.ACTION_CREATE_SHORTCUT)
+                .setClassName(provider.activityInfo.packageName, provider.activityInfo.name);
+        try {
+            startActivityForResult(request, REQUEST_SHORTCUT);
+        } catch (ActivityNotFoundException | SecurityException unavailable) {
+            target.error.setText(getString(R.string.error_shortcut_unsupported));
+            return;
+        }
+        // Leaving this screen closes the editor, so reopen it from the draft with the result.
+        shortcutDraft = draft;
+        target.dialog.dismiss();
+        editor = null;
+    }
+    @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode != REQUEST_SHORTCUT || shortcutDraft == null) return;
+        Bundle draft = shortcutDraft;
+        shortcutDraft = null;
+        AppShortcut chosen = resultCode == RESULT_OK ? AppShortcut.fromResult(data, draft.getString("provider")) : null;
+        if (chosen != null) {
+            draft.putString("shortcut_uri", chosen.uri);
+            draft.putString("shortcut_name", chosen.name);
+        }
+        ShortcutRule original = null;
+        for (ShortcutRule rule : store.load()) if (rule.id.equals(draft.getString("id"))) original = rule;
+        editor = new Editor(original, draft);
+        editor.show();
+        if (resultCode == RESULT_OK && chosen == null) editor.error.setText(getString(R.string.error_shortcut_unsupported));
+    }
     private String appLabel(String pkg) {
         try {
             if (getPackageManager().getLaunchIntentForPackage(pkg) == null) return getString(R.string.app_missing);
@@ -599,6 +680,7 @@ public final class MainActivity extends Activity {
         } catch (android.content.pm.PackageManager.NameNotFoundException e) { return getString(R.string.app_missing); }
     }
     private String ruleDescription(ShortcutRule rule) {
+        if (ActionCatalog.LAUNCH_SHORTCUT.equals(rule.actionId)) return getString(R.string.launch_shortcut_named, bidi(rule.shortcutName));
         return ActionCatalog.LAUNCH_APP.equals(rule.actionId) ? getString(R.string.launch_app_named, bidi(appLabel(rule.packageName))) : ActionCatalog.title(MainActivity.this, rule.actionId);
     }
     private void openSettings() {

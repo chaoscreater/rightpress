@@ -63,8 +63,11 @@
     <string name="choose_app">Wybierz aplikację do uruchomienia</string>
     <string name="choose_action">Wybierz działanie</string>
     <string name="no_launchable_apps">Brak aplikacji do uruchomienia</string>
+    <string name="choose_shortcut">Wybierz skrót aplikacji</string>
+    <string name="no_shortcut_apps">Żadna aplikacja nie udostępnia skrótów</string>
     <string name="app_missing">Aplikacja niedostępna · wybierz ponownie</string>
     <string name="launch_app_named">Uruchom aplikację · %1$s</string>
+    <string name="launch_shortcut_named">Skrót · %1$s</string>
     <string name="consent_title">Dostęp przez usługę dostępności</string>
     <string name="consent_body">RightPress korzysta z interfejsu API dostępności do obsługi kliknięć prawym przyciskiem myszy i skrótów klawiatury zewnętrznej. Działa, gdy usługa jest włączona, nawet po zamknięciu ekranu aplikacji.\n\nDostęp i działania\n• Sprawdzanie hierarchii, położenia i obsługiwanych działań elementów ekranu\n• Odbieranie zdarzeń klawiatury i porównywanie ich ze skrótami\n• Zamiana kliknięć prawym przyciskiem, kliknięć i ruchów kółka na długie naciśnięcia, dotyk i przewijanie\n• Wykonywanie wybranych działań Wstecz, Ekran główny, powiadomienia i uruchamianie aplikacji\n\nPrzechowywanie i udostępnianie\n• Bez zapisywania zawartości ekranu i historii wprowadzania\n• Na tym urządzeniu przechowywane są tylko ustawienia i zgoda\n• Bez przesyłania i udostępniania danych na zewnątrz\n\nUsługę można w każdej chwili wyłączyć w ustawieniach dostępności Androida.</string>
     <string name="consent_accept">Zgadzam się, kontynuuj</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">Otwórz powiadomienia</string>
     <string name="action_quick_settings">Otwórz szybkie ustawienia</string>
     <string name="action_launch_app">Uruchom aplikację</string>
+    <string name="action_launch_shortcut">Uruchom skrót aplikacji</string>
     <string name="action_toggle_mouse">Włącz/wyłącz zmianę działania myszy</string>
     <string name="description_unknown">Nieobsługiwane działanie</string>
     <string name="description_long_press">Długie naciśnięcie w miejscu wskaźnika · w razie braku obsługi dotyk po zwolnieniu</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">Otwórz panel powiadomień</string>
     <string name="description_quick_settings">Otwórz szybkie ustawienia</string>
     <string name="description_launch_app">Uruchom wybraną aplikację</string>
+    <string name="description_launch_shortcut">Uruchom skrót udostępniany przez inną aplikację</string>
     <string name="description_toggle_mouse">Włącz/wyłącz tylko tryb myszy · zachowaj ustawienia klawiatury</string>
     <string name="error_duplicate_chord">Kombinacja już przypisana · obejmuje wyłączone skróty</string>
     <string name="error_mouse_action">Nieobsługiwane działanie prawego przycisku</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">Nie udało się zapisać skrótu</string>
     <string name="consent_required">Najpierw zaakceptuj informacje o dostępności w RightPress</string>
     <string name="error_launch_app">Nie udało się uruchomić aplikacji · wybierz ją ponownie</string>
+    <string name="error_shortcut_unsupported">Aplikacja nie zwróciła użytecznego skrótu</string>
+    <string name="error_launch_shortcut">Nie udało się uruchomić skrótu · wybierz go ponownie</string>
     <string name="error_action_unavailable">Działanie niedostępne na tym ekranie</string>
     <string name="overlay_title">Zmiana działania myszy RightPress</string>
     <string name="stop_mouse">Wyłącz mysz</string>

@@ -178,7 +178,7 @@ public final class MouseLongPressService extends AccessibilityService {
         for (ShortcutRule rule : store.load()) {
             if (rule.enabled && rule.keyCode == event.getKeyCode() && rule.modifiers == modifiers) {
                 consumedKeys.add(key);
-                performShortcutAction(rule.actionId, rule.packageName);
+                performShortcutAction(rule.actionId, rule.target());
                 return true;
             }
         }
@@ -193,16 +193,23 @@ public final class MouseLongPressService extends AccessibilityService {
     }
 
     /** Executes one whitelisted action, or accepts one deferred action while a touch finishes.
-     * Keyboard shortcuts work even with mouse mode off. */
-    public boolean performShortcutAction(String actionId, String packageName) {
+     * Keyboard shortcuts work even with mouse mode off. The target is a package name for
+     * LAUNCH_APP, a saved AppShortcut URI for LAUNCH_SHORTCUT and unused otherwise. */
+    public boolean performShortcutAction(String actionId, String target) {
         if (!AccessibilityConsent.isAccepted(this)) return false;
         if (!ActionCatalog.isKeyboardAction(actionId)) return false;
         try {
             Intent launch = null;
             if (ActionCatalog.LAUNCH_APP.equals(actionId)) {
-                launch = packageName == null ? null : getPackageManager().getLaunchIntentForPackage(packageName);
+                launch = target == null ? null : getPackageManager().getLaunchIntentForPackage(target);
                 if (launch == null) {
                     Toast.makeText(this, getString(R.string.error_launch_app), Toast.LENGTH_SHORT).show();
+                    return false;
+                }
+            } else if (ActionCatalog.LAUNCH_SHORTCUT.equals(actionId)) {
+                launch = AppShortcut.parse(target);
+                if (launch == null) {
+                    Toast.makeText(this, getString(R.string.error_launch_shortcut), Toast.LENGTH_SHORT).show();
                     return false;
                 }
             }
@@ -211,7 +218,7 @@ public final class MouseLongPressService extends AccessibilityService {
                     // Public APIs cannot safely cancel an already submitted touch.
                     // Keep at most one requested transition until its final UP/CANCEL.
                     if (deferredShortcut != null) return false;
-                    deferredShortcut = () -> performShortcutAction(actionId, packageName);
+                    deferredShortcut = () -> performShortcutAction(actionId, target);
                     return true;
                 }
                 cancelPendingRelay();
@@ -226,6 +233,7 @@ public final class MouseLongPressService extends AccessibilityService {
                     enableMode(!modeEnabled);
                     return true;
                 case ActionCatalog.LAUNCH_APP:
+                case ActionCatalog.LAUNCH_SHORTCUT:
                     startActivity(launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
                     return true;
                 default: return false;
@@ -233,6 +241,8 @@ public final class MouseLongPressService extends AccessibilityService {
         } catch (RuntimeException ex) {
             Toast.makeText(this, ActionCatalog.LAUNCH_APP.equals(actionId)
                 ? getString(R.string.error_launch_app)
+                : ActionCatalog.LAUNCH_SHORTCUT.equals(actionId)
+                ? getString(R.string.error_launch_shortcut)
                 : getString(R.string.error_action_unavailable), Toast.LENGTH_SHORT).show();
             return false;
         }

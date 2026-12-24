@@ -13,6 +13,7 @@ RightPress is a local Android mouse and external-keyboard utility. It has no acc
 - **Keyboard events:** key codes and modifier states, used temporarily to match shortcuts and correctly consume their key-down/key-up events. Unassigned keys pass through. RightPress does not store typed sentences, passwords or a keyboard-event history.
 - **Shortcut recording:** only after you start the recorder, the selected key combination is held for editing and saved if you choose Save. It is a shortcut setting, not a typing log.
 - **Launchable apps:** the app picker queries visible launcher entries and displays their names. A selected target's package identifier is saved with its shortcut. RightPress does not request `QUERY_ALL_PACKAGES`.
+- **App shortcuts (versions after 1.0.3):** if you choose this action, RightPress lists apps that offer shortcuts and opens the one you pick. The shortcut name and launch instruction that app returns are saved with your rule on the device and used only to run it.
 
 Accessibility permission is broad. Android may expose information through this permission beyond what this implementation uses. The in-app disclosure explains the intended use before you choose whether to enable the service.
 
@@ -53,6 +54,7 @@ This notice will be updated when the app's data handling changes.
 - 키보드 이벤트: 키 코드·보조키 상태를 단축키와 비교하고 누름·뗌 처리에 일시 사용. 입력 문장·비밀번호·키 입력 이력 저장 없음. 미등록 키는 원래대로 전달.
 - 단축키 입력 대기: 사용자가 시작했을 때 조합을 편집용으로 보관. 저장을 선택한 조합만 설정에 저장.
 - 앱 선택: 조회 가능한 실행 앱 이름 표시. 선택한 앱 패키지 식별자만 규칙에 저장. `QUERY_ALL_PACKAGES` 권한 없음.
+- 앱 바로가기(1.0.3 이후 버전): 이 동작을 선택하면 바로가기 제공 앱을 표시하고 선택한 앱을 엶. 해당 앱이 돌려준 바로가기 이름과 실행 정보는 규칙과 함께 기기에만 저장하며 실행에만 사용.
 - 로컬 저장: 기능별 ON/OFF, 우클릭 동작, 길게 누르기 옵션, 휠 스크롤 양, 단축키 조합·동작·대상 앱, 접근성 동의 상태.
 - 알림(1.0.3): 마우스 변환 중 기기 안에서 만드는 마우스 중지 알림. 알림 권한을 한 번 요청. 화면·입력 내용 미포함, 외부 전송 없음. 거부해도 앱 스위치와 Ctrl+Alt+R로 중지 가능.
 - 앱 언어: Android 앱별 언어 시스템이 기기에 별도 저장. RightPress에서 업로드하지 않음. 번역 추가에 따른 입력·화면 데이터 처리 변경 없음.

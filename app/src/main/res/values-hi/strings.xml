@@ -63,8 +63,11 @@
     <string name="choose_app">खोलने के लिए ऐप चुनें</string>
     <string name="choose_action">काम चुनें</string>
     <string name="no_launchable_apps">खोलने के लिए कोई ऐप उपलब्ध नहीं</string>
+    <string name="choose_shortcut">ऐप शॉर्टकट चुनें</string>
+    <string name="no_shortcut_apps">कोई ऐप शॉर्टकट नहीं देता</string>
     <string name="app_missing">ऐप उपलब्ध नहीं · फिर चुनें</string>
     <string name="launch_app_named">ऐप खोलें · %1$s</string>
+    <string name="launch_shortcut_named">शॉर्टकट · %1$s</string>
     <string name="consent_title">सुलभता का ऐक्सेस</string>
     <string name="consent_body">RightPress माउस के राइट-क्लिक और बाहरी कीबोर्ड के शॉर्टकट संभालने के लिए सुलभता API का उपयोग करता है। सेवा चालू होने तक यह काम करता है, भले ही आप ऐप की स्क्रीन बंद कर दें।\n\nऐक्सेस और काम\n• स्क्रीन के तत्वों का पदानुक्रम, जगह और समर्थित कार्रवाइयाँ जाँचना\n• कुंजी इवेंट प्राप्त करना और आपके शॉर्टकट से मिलान करना\n• राइट-क्लिक, क्लिक और व्हील इनपुट को देर तक दबाने, टच और स्क्रोल में बदलना\n• आपके चुने हुए वापस जाएँ, होम, सूचनाएँ और ऐप खोलने के काम करना\n\nस्टोरेज और शेयर करना\n• स्क्रीन की सामग्री या इनपुट इतिहास कभी सेव नहीं किया जाता\n• केवल सेटिंग और सहमति इस डिवाइस पर सेव होती हैं\n• बाहर कोई डेटा भेजा या शेयर नहीं किया जाता\n\nआप Android की सुलभता सेटिंग में किसी भी समय सेवा बंद कर सकते हैं।</string>
     <string name="consent_accept">सहमति दें और जारी रखें</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">सूचनाएँ खोलें</string>
     <string name="action_quick_settings">झटपट सेटिंग खोलें</string>
     <string name="action_launch_app">ऐप खोलें</string>
+    <string name="action_launch_shortcut">ऐप शॉर्टकट चलाएँ</string>
     <string name="action_toggle_mouse">माउस का बदला हुआ काम चालू/बंद करें</string>
     <string name="description_unknown">असमर्थित काम</string>
     <string name="description_long_press">पॉइंटर की जगह देर तक दबाएँ · समर्थन न होने पर छोड़ने के बाद टच करें</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">सूचना पैनल खोलें</string>
     <string name="description_quick_settings">झटपट सेटिंग खोलें</string>
     <string name="description_launch_app">चुना हुआ ऐप खोलें</string>
+    <string name="description_launch_shortcut">दूसरे ऐप का दिया शॉर्टकट चलाएँ</string>
     <string name="description_toggle_mouse">केवल माउस मोड चालू/बंद करें · कीबोर्ड सेटिंग बनाए रखें</string>
     <string name="error_duplicate_chord">संयोजन पहले से तय है · बंद शॉर्टकट भी शामिल हैं</string>
     <string name="error_mouse_action">राइट-क्लिक का काम समर्थित नहीं है</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">शॉर्टकट सेव नहीं हो सका</string>
     <string name="consent_required">पहले RightPress में सुलभता की जानकारी से सहमति दें</string>
     <string name="error_launch_app">ऐप नहीं खुल सका · फिर चुनें</string>
+    <string name="error_shortcut_unsupported">इस ऐप से काम का शॉर्टकट नहीं मिला</string>
+    <string name="error_launch_shortcut">शॉर्टकट नहीं चल सका · फिर चुनें</string>
     <string name="error_action_unavailable">इस स्क्रीन पर यह काम उपलब्ध नहीं है</string>
     <string name="overlay_title">RightPress माउस का काम बदलें</string>
     <string name="stop_mouse">माउस बंद करें</string>

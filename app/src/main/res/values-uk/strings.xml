@@ -63,8 +63,11 @@
     <string name="choose_app">Виберіть застосунок для запуску</string>
     <string name="choose_action">Виберіть дію</string>
     <string name="no_launchable_apps">Немає доступних застосунків для запуску</string>
+    <string name="choose_shortcut">Виберіть ярлик застосунку</string>
+    <string name="no_shortcut_apps">Немає застосунків із ярликами</string>
     <string name="app_missing">Застосунок недоступний · виберіть знову</string>
     <string name="launch_app_named">Запустити застосунок · %1$s</string>
+    <string name="launch_shortcut_named">Ярлик · %1$s</string>
     <string name="consent_title">Доступ через спец. можливості</string>
     <string name="consent_body">RightPress використовує Accessibility API для обробки правої кнопки миші та сполучень зовнішньої клавіатури. Поки службу ввімкнено, вона працює навіть після закриття екрана застосунку.\n\nДоступ і дії\n• Перевірка ієрархії, положення та підтримуваних дій елементів екрана\n• Отримання подій клавіш і зіставлення з вашими сполученнями\n• Перетворення правого клацання, клацань і коліщатка на тривалі натискання, дотики та прокручування\n• Виконання вибраних вами дій: назад, головний екран, сповіщення й запуск застосунків\n\nЗбереження й передавання\n• Вміст екрана й історія введення ніколи не зберігаються\n• На цьому пристрої зберігаються лише налаштування й згода\n• Дані не надсилаються й не передаються за межі пристрою\n\nСлужбу можна будь-коли вимкнути в налаштуваннях спеціальних можливостей Android.</string>
     <string name="consent_accept">Погодитися й продовжити</string>
@@ -84,6 +87,7 @@
     <string name="action_notifications">Відкрити сповіщення</string>
     <string name="action_quick_settings">Відкрити швидкі налаштування</string>
     <string name="action_launch_app">Запустити застосунок</string>
+    <string name="action_launch_shortcut">Запустити ярлик застосунку</string>
     <string name="action_toggle_mouse">Перемкнути перепризначення миші</string>
     <string name="description_unknown">Непідтримувана дія</string>
     <string name="description_long_press">Тривале натискання біля вказівника · без підтримки — дотик після відпускання</string>
@@ -93,6 +97,7 @@
     <string name="description_notifications">Відкрити панель сповіщень</string>
     <string name="description_quick_settings">Відкрити швидкі налаштування</string>
     <string name="description_launch_app">Запустити вибраний застосунок</string>
+    <string name="description_launch_shortcut">Запустити ярлик іншого застосунку</string>
     <string name="description_toggle_mouse">Перемкнути лише режим миші · зберегти налаштування клавіатури</string>
     <string name="error_duplicate_chord">Сполучення вже призначено · зокрема вимкнені</string>
     <string name="error_mouse_action">Дія правої кнопки не підтримується</string>
@@ -106,6 +111,8 @@
     <string name="error_save_shortcut">Не вдалося зберегти сполучення</string>
     <string name="consent_required">Спершу погодьтеся з поясненням використання спец. можливостей у RightPress</string>
     <string name="error_launch_app">Не вдалося запустити застосунок · виберіть знову</string>
+    <string name="error_shortcut_unsupported">Застосунок не повернув придатний ярлик</string>
+    <string name="error_launch_shortcut">Не вдалося запустити ярлик · виберіть знову</string>
     <string name="error_action_unavailable">Дія недоступна на цьому екрані</string>
     <string name="overlay_title">Перепризначення миші RightPress</string>
     <string name="stop_mouse">Вимкнути мишу</string>
